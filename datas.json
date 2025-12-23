@@ -1,0 +1,31 @@
+[
+
+  {
+
+    "city": "Ha Noi",
+
+     "temperature_celsius": 30,
+
+     "humidity_percent": 70,
+
+    "wind_kmh": 15,
+
+    "condition": "Nhieu may"
+
+  },
+
+  {
+
+    "city": "TP. Ho Chi Minh",
+
+     "temperature_celsius": 32,
+
+     "humidity_percent": 65,
+
+    "wind_kmh": 10,
+
+    "condition": "Nang nhe"
+
+  }
+
+]
