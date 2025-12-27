@@ -1,31 +1,49 @@
-[
+{
 
-  {
+  "quiz_sets": [
 
-    "city": "Ha Noi",
+    {
 
-     "temperature_celsius": 30,
+      "id": 1,
 
-     "humidity_percent": 70,
+      "questions": [
 
-    "wind_kmh": 15,
+        { "id": 1, "correct": "A" },
 
-    "condition": "Nhieu may"
+        { "id": 2, "correct": "C" },
 
-  },
 
-  {
 
-    "city": "TP. Ho Chi Minh",
+        { "id": 15, "correct": "C" }
 
-     "temperature_celsius": 32,
+      ]
 
-     "humidity_percent": 65,
+    },
 
-    "wind_kmh": 10,
+    {
 
-    "condition": "Nang nhe"
+      "id": 2,
 
-  }
+      "questions": [
 
-]
+        { "id": 1, "correct": "B" },
+
+
+        { "id": 15, "correct": "D" }
+
+      ]
+
+    }
+
+  ],
+
+  "prizes": [
+
+    { "question_id": 1, "amount": 200000 },
+
+
+    { "question_id": 15, "amount": 150000000 }
+
+  ]
+
+}
